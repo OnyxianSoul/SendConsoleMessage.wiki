@@ -1,1 +1,2 @@
-Hey there! The wiki is located at https://onyxiansoul.github.io/SendConsoleMessage/ , Good luck!
+Hey there, the wiki for this plugin will be located at it's thread :) !
+Good luck :)
